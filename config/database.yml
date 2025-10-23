@@ -21,7 +21,7 @@ default: &default
   host: localhost
   port: 5432
   username: <%= Rails.application.credentials.database.username %>
-  password: 1<%= Rails.application.credentials.database.password %>
+  password: <%= Rails.application.credentials.database.password %>
 
 
 development:
