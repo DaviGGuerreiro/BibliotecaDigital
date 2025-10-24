@@ -1,15 +1,37 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
 one:
-  title: MyString
-  description: MyText
-  status: MyString
+  title: "Harry Potter"
+  description: "Livro muito bom"
+  status: "rascunho"
   author: one
   user: one
+  type: "Book" 
+  isbn: "1234567890123"
+  pages: 350
+  #duration:
+  #doi: "10.1000/100"
 
 two:
-  title: MyString
-  description: MyText
-  status: MyString
+  title: "Eletronica Aplcada"
+  description: "qualquer"
+  status: "publicado"
   author: two
   user: two
+  type: "Article"
+  #isbn: "1234567890123"
+  #pages: 350
+  #duration:
+  doi: "22.2222/222"
+
+three:
+  title: "Castelo Animado"
+  description: "qualquer coisa"
+  status: "arquivado"
+  author: two
+  user: two
+  type: "Video"
+  #isbn: "1234567890123"
+  #pages: 350
+  duration: 90
+  #doi: "22.2222/222"

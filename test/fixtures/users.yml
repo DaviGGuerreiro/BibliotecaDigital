@@ -2,8 +2,8 @@
 
 one:
   email: "usuarios1@gmail.com"
-  passaword_digest: <%= BCrypt::Password.create('senha1') %>
+  password_digest: <%= BCrypt::Password.create('senha1') %>
 
 two:
   email: "usuario2@gmail.com"
-  passaword_digest: <%= BCrypt::Password.create('senha2') %>
+  password_digest: <%= BCrypt::Password.create('senha2') %>
