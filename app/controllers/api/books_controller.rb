@@ -49,7 +49,7 @@ class Api::BooksController < ApplicationController
         :author_id,    
         :user_id,      
         :isbn,       
-        :page_count 
+        :pages
         )
     end
 end

@@ -48,7 +48,6 @@ class Api::VideosController < ApplicationController
         :status, 
         :author_id,    
         :user_id,      
-        :isbn,       
         :duration
         )
     end
